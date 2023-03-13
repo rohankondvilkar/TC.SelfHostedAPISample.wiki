@@ -1,6 +1,6 @@
-Create a Windows Service and Rename the Service1.cs file to your desired name.
-Install the Nuget Package named "Microsoft.AspNet.WebApi.OwinSelfHost"
-Declare a public variable as mentioned below
+* 1. Create a Windows Service and Rename the Service1.cs file to your desired name.
+* 1. Install the Nuget Package named "Microsoft.AspNet.WebApi.OwinSelfHost"
+* 1. Declare a public variable as mentioned below
 `HttpSelfHostServer httpSelfHostServer;`
 
 On the start event of your services, enter the following code
