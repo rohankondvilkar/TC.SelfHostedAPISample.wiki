@@ -1,9 +1,10 @@
-* 1. Create a Windows Service and Rename the Service1.cs file to your desired name.
-* 1. Install the Nuget Package named "Microsoft.AspNet.WebApi.OwinSelfHost"
-* 1. Declare a public variable as mentioned below
+* Create a Windows Service and Rename the Service1.cs file to your desired name.
+* Install the Nuget Package named "Microsoft.AspNet.WebApi.OwinSelfHost"
+* Declare a public variable as mentioned below
+
 `HttpSelfHostServer httpSelfHostServer;`
 
-On the start event of your services, enter the following code
+* On the start event of your services, enter the following code
 
 `var config = new HttpSelfHostConfiguration(ConfigurationManager.AppSettings["SelfHostAPIUrl"]);
             config.Routes.MapHttpRoute(
@@ -19,6 +20,6 @@ On the start event of your services, enter the following code
                 httpSelfHostServer.OpenAsync().Wait();
             }`
 
-On the close event of your service, enter the following code
+* On the close event of your service, enter the following code
 
 `httpSelfHostServer.CloseAsync().Wait();`
